@@ -9,3 +9,4 @@
 | [MangaReader](https://mangareader.to/) | mr: | NO |
 | [Hasta Team](https://reader.hastateam.com/) | ht: | YES |
 | [DDT Hasta Team](https://ddt.hastateam.com/) | ddtht: | YES |
+| [Phoenix Scans](https://www.phoenixscans.com/) | ps: | YES |
