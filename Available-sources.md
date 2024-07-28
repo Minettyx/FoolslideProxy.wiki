@@ -6,7 +6,6 @@
 | [One Piece Power](https://onepiecepower.com/) | opp: | YES |
 | [Tutto Anime Manga](https://tuttoanimemanga.net/) | tam: | YES |
 | [MangaReader](https://mangareader.to/) | mr: | NO |
-| [MangaReader](https://mangareader.to/) | mr: | NO |
 | [Hasta Team](https://reader.hastateam.com/) | ht: | YES |
 | [DDT Hasta Team](https://ddt.hastateam.com/) | ddtht: | YES |
 | [Phoenix Scans](https://www.phoenixscans.com/) | ps: | YES |
